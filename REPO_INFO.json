@@ -1,0 +1,19 @@
+{
+  "name": "mall4cloud-platform",
+  "system": "mall4cloud",
+  "role": "SERVICE",
+  "description": "平台端后台业务：平台用户、系统配置、平台运营相关接口。",
+  "techStack": "Java 17 / Spring Boot 4.0.3 / Spring Cloud / Nacos / Maven",
+  "isEntry": false,
+  "allowAgentModify": true,
+  "buildCommand": "mvn -q -DskipTests package",
+  "testCommand": "mvn -q test",
+  "dependsOn": [
+    "mall4cloud-common-api"
+  ],
+  "modules": [
+    "mall4cloud-platform"
+  ],
+  "language": "Java",
+  "port": 9112
+}
